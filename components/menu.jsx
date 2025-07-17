@@ -1,0 +1,71 @@
+import { useState } from "react";
+
+export default function Menu() {
+  const [isOpen, setIsOpen] = useState(false);
+  console.log("Menu is rendering...");
+
+  return (
+    <>
+      <header className="fixed top-0 left-0 w-full h-[90px] flex items-center z-40 px-4 md:px-8 transition-all duration-300">
+        <div className="flex items-center justify-between w-full max-w-screen-xl mx-auto">
+          {/* LOGO */}
+          <button className="text-white cursor-pointer">
+            {/* Reemplaza esto con tu SVG o imagen */}
+            <span className="text-xl font-bold">Valentin Ruiz </span>
+          </button>
+
+          {/* BOTÓN MENÚ */}
+          <button
+            onClick={() => {
+              console.log("hello");
+              setIsOpen(true);
+            }}
+            className="flex flex-col items-center justify-center w-[22px] space-y-1 transition-transform duration-300 cursor-pointer"
+          >
+            <span className="block h-[2px] w-full bg-white"></span>
+            <span className="block h-[2px] w-full bg-white"></span>
+          </button>
+        </div>
+      </header>
+
+      {/* Fullscreen Menu */}
+      {isOpen && (
+        <nav className="fixed top-0 left-0 w-full h-screen z-40 bg-white flex flex-col items-center justify-center text-center transition-all duration-500 ease-in-out">
+          {/* Fondo blanco */}
+          <div className="absolute inset-0 bg-white transition duration-500" />
+
+          {/* Botón cerrar */}
+          <button
+            onClick={() => setIsOpen(false)}
+            className="absolute top-6 right-6 text-black text-2xl"
+          >
+            ✕
+          </button>
+
+          {/* Navegación */}
+          <ul className="z-10 space-y-12 text-3xl font-semibold text-gray-400">
+            {["Home", "About us", "Our projects"].map((item, i) => (
+              <li key={i}>
+                <a
+                  href="#"
+                  className={`flex flex-col items-center transition-opacity duration-300 ${
+                    i === 0
+                      ? "text-gray-900 opacity-100"
+                      : "text-gray-400 opacity-40"
+                  }`}
+                >
+                  {item}
+                  <div
+                    className={`mt-2 h-[1px] w-[100px] ${
+                      i === 0 ? "bg-gray-800" : "bg-gray-300"
+                    }`}
+                  ></div>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
+    </>
+  );
+}
