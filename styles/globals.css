@@ -20,3 +20,15 @@
     }
   }
 }
+
+.tab_section .tablink.active h2 {
+  color: #6366f1 !important; /* indigo-500 */
+}
+
+:root {
+  --color-blue-dark: #102230;
+  --color-primary: #3edf75; /* Ajusta según tu branding */
+}
+.text-primary {
+  color: var(--color-primary);
+}

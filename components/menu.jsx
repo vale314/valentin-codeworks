@@ -1,29 +1,52 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 export default function Menu() {
   const [isOpen, setIsOpen] = useState(false);
-  console.log("Menu is rendering...");
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY > 10) {
+        setIsScrolled(true);
+      } else {
+        setIsScrolled(false);
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   return (
     <>
-      <header className="fixed top-0 left-0 w-full h-[90px] flex items-center z-40 px-4 md:px-8 transition-all duration-300">
+      <header
+        className={`fixed top-0 left-0 w-full h-[70px] flex items-center z-40 px-4 md:px-8 transition-all duration-300 ${
+          isScrolled
+            ? "bg-white shadow text-black"
+            : "bg-transparent text-white"
+        }`}
+      >
         <div className="flex items-center justify-between w-full max-w-screen-xl mx-auto">
           {/* LOGO */}
-          <button className="text-white cursor-pointer">
-            {/* Reemplaza esto con tu SVG o imagen */}
-            <span className="text-xl font-bold">Valentin Ruiz </span>
+          <button className="cursor-pointer">
+            <span className="text-xl font-bold">Valentin Ruiz</span>
           </button>
 
           {/* BOTÓN MENÚ */}
           <button
-            onClick={() => {
-              console.log("hello");
-              setIsOpen(true);
-            }}
+            onClick={() => setIsOpen(true)}
             className="flex flex-col items-center justify-center w-[22px] space-y-1 transition-transform duration-300 cursor-pointer"
           >
-            <span className="block h-[2px] w-full bg-white"></span>
-            <span className="block h-[2px] w-full bg-white"></span>
+            <span
+              className={`block h-[2px] w-full ${
+                isScrolled ? "bg-black" : "bg-white"
+              }`}
+            ></span>
+            <span
+              className={`block h-[2px] w-full ${
+                isScrolled ? "bg-black" : "bg-white"
+              }`}
+            ></span>
           </button>
         </div>
       </header>

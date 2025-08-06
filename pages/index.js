@@ -1,5 +1,9 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import Hero from "@/components/hero";
+import ServicesTabs from "@/components/ServicesTabs";
+import WhoWeAreSection from "@/components/WhoWeAreSection";
+import RootsSection from "@/components/RootsSection";
+import WhatWeDo from "@/components/WhatWeDo";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,6 +19,10 @@ export default function Home() {
   return (
     <div className="font-sans">
       <Hero />
+      <ServicesTabs />
+      <WhoWeAreSection />
+      <RootsSection />
+      <WhatWeDo />
     </div>
   );
 }
