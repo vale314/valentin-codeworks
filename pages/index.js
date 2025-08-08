@@ -5,6 +5,8 @@ import WhoWeAreSection from "@/components/WhoWeAreSection";
 import RootsSection from "@/components/RootsSection";
 import WhatWeDo from "@/components/WhatWeDo";
 import OurWork from "@/components/ourWork";
+import ContactSection from "@/components/ContactSection";
+import Footer from "@/components/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,6 +27,8 @@ export default function Home() {
       <RootsSection />
       <WhatWeDo />
       <OurWork />
+      <ContactSection />
+      <Footer />
     </div>
   );
 }
