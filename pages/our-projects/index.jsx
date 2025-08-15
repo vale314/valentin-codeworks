@@ -1,17 +1,17 @@
+import ContactSection from "@/components/ContactSection";
+import Footer from "@/components/Footer";
+import Menu from "@/components/menu";
 import OurProjectsHeader from "@/components/our-projects/OurProjectsHeader";
+import ProjectsSection from "@/components/our-projects/ProjectsSection";
 
 export default function OurProjectsPage() {
   return (
     <main className="min-h-screen bg-[#021E3B] text-white overflow-x-hidden">
+      <Menu />
       <OurProjectsHeader />
-
-      <div className="max-w-[1200px] mx-auto px-6 py-12">
-        <h2 className="text-3xl font-semibold mb-8">All Projects</h2>
-
-        <div className="rounded-lg border border-white/10 p-6 text-white/80">
-          Empieza a construir tu listado de proyectos aquí.
-        </div>
-      </div>
+      <ProjectsSection />
+      <ContactSection />
+      <Footer />
     </main>
   );
 }

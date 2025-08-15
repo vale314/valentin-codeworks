@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { useState, useEffect } from "react";
 
 export default function Menu() {
@@ -28,9 +29,9 @@ export default function Menu() {
       >
         <div className="flex items-center justify-between w-full max-w-screen-xl mx-auto">
           {/* LOGO */}
-          <button className="cursor-pointer">
+          <Link className="cursor-pointer" href="/">
             <span className="text-xl font-bold">Valentin Ruiz</span>
-          </button>
+          </Link>
 
           {/* BOTÓN MENÚ */}
           <button
