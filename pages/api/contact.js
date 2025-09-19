@@ -3,7 +3,30 @@ import { Resend } from "resend";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
+// --- Rate limit sencillo en memoria ---
+const RATE_LIMIT_WINDOW_MS = 60 * 1000; // 1 minuto
+const RATE_LIMIT_MAX = 5; // máx. 5 envíos por IP/min
+const ipHits = new Map();
+
+function rateLimit(req) {
+  const ip =
+    req.headers["x-forwarded-for"]?.split(",")[0]?.trim() ||
+    req.socket.remoteAddress ||
+    "unknown";
+  const now = Date.now();
+  const hits = ipHits.get(ip) || [];
+  // limpiar ventana
+  const recent = hits.filter((ts) => now - ts < RATE_LIMIT_WINDOW_MS);
+  recent.push(now);
+  ipHits.set(ip, recent);
+  return recent.length <= RATE_LIMIT_MAX;
+}
+
 export default async function handler(req, res) {
+  //   if (!rateLimit(req)) {
+  //   return res.status(429).json({ ok: false, error: "Too many requests" });
+  // }
+
   if (req.method !== "POST") {
     return res.status(405).json({ ok: false, error: "Method not allowed" });
   }
