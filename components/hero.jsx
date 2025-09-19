@@ -17,8 +17,8 @@ export default function Hero() {
           Welcome to Valentin Ruiz
         </h1>
         <h2 className="mt-4 text-white animate-fade-in-scale text-[2.85rem] sm:text-5xl font-semibold leading-tight">
-          We’re here to bring <br />
-          <span className="text-green-400">your vision to life.</span>
+          Where your idea <br />
+          <span className="text-green-400">becomes reality.</span>
         </h2>
       </div>
       <div className="absolute bottom-[130px] left-1/2 transform -translate-x-1/2 z-10">
@@ -27,7 +27,7 @@ export default function Hero() {
           className="flex flex-col items-center gap-3 text-white"
         >
           <span className="text-sm font-normal select-none">
-            Let's get to know each other
+            Discover what we can build together.
           </span>
           <div className="w-[22px] h-[22px] rounded-full border-2 border-green-400 flex justify-center items-center" />
         </button>

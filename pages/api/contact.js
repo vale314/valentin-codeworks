@@ -1,0 +1,34 @@
+// pages/api/contact.js
+import { Resend } from "resend";
+
+const resend = new Resend(process.env.RESEND_API_KEY);
+
+export default async function handler(req, res) {
+  if (req.method !== "POST") {
+    return res.status(405).json({ ok: false, error: "Method not allowed" });
+  }
+
+  try {
+    const { name, email, message, _hp } = req.body || {};
+
+    // Honeypot anti-bots
+    if (_hp) return res.status(200).json({ ok: true });
+
+    if (!name || !email || !message) {
+      return res.status(400).json({ ok: false, error: "Missing fields" });
+    }
+
+    const result = await resend.emails.send({
+      from: "Contact <contact@rouv.com.mx>", // usa remitente de dominio verificado en Resend
+      to: ["contact@rouv.com.mx"],
+      subject: `New message from ${name}`,
+      reply_to: email,
+      text: `Name: ${name}\nEmail: ${email}\n\n${message}`,
+    });
+
+    return res.status(200).json({ ok: true, id: result.id });
+  } catch (err) {
+    console.error(err);
+    return res.status(500).json({ ok: false, error: "Email error" });
+  }
+}

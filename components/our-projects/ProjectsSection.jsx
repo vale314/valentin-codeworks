@@ -4,12 +4,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 
-const FILTERS = [
-  "All",
-  "Branding & Web design",
-  "Web design",
-  "Digital product design",
-];
+const FILTERS = ["All", "Branding & Web design", "Digital product design"];
 
 const PROJECTS = [
   {
@@ -25,6 +20,13 @@ const PROJECTS = [
     type: "Web design & Marketing",
     img: "/assets/ourwork2.jpg",
     desc: "A professional website for a legal firm designed to convey trust, authority, and expertise. It features a refined visual identity, responsive design, strategic SEO for higher search engine visibility, and an elegant user experience tailored to connect with clients seeking legal services.",
+  },
+  {
+    slug: "glamur",
+    title: "Glamur",
+    type: "Branding & Web design",
+    img: "/assets/ourwork11.jpg",
+    desc: "An innovative e-commerce app by Valentin CodeWorks LLC, featuring proprietary AI clothing recognition (CNN) and built with React Native to deliver a smart and scalable shopping experience.",
   },
   {
     slug: "punto-capillare",
@@ -81,6 +83,14 @@ const PROJECTS = [
     type: "Branding & Web design",
     img: "/assets/ourwork10.jpg",
     desc: "A beautifully designed and highly functional website that reflects professionalism and trust. This project stands out for its clean interface, intuitive navigation, and effective presentation of medical services, delivering an excellent user experience.",
+  },
+
+  {
+    slug: "b-master-gyms-system",
+    title: "B-Master Gym System",
+    type: "Management Software",
+    img: "/assets/ourwork12.jpg",
+    desc: "A comprehensive gym management platform developed in Java using Spring Boot and JavaFX, designed to streamline membership control, sales tracking, and overall business operations with efficiency and scalability.",
   },
 ];
 

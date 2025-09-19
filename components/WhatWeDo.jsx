@@ -6,21 +6,21 @@ const sections = [
     image: "/assets/website.svg",
     alt: "Product Discovery",
     description:
-      "Every great product starts with understanding. In this phase, we work closely with you to transform your ideas into a focused and actionable plan. Through collaborative workshops and strategic research, we uncover key insights, identify opportunities, and align around a shared vision. Our goal is to build clarity, momentum, and a strong foundation for everything that follows.",
+      "Every successful project starts with a clear vision. In this phase, we sit down with you to explore your idea, define the scope, and shape it into a practical plan. Together, we review objectives, estimate costs and timelines, and suggest the best approaches to bring your project to life. Once the strategy is set and approved, we move forward with confidence, ensuring that every step is aligned with your goals.",
   },
   {
-    title: "Product Design (UX/UI process)",
+    title: "Software Development",
     image: "/assets/website2.svg",
-    alt: "Product Design",
+    alt: "Software Development",
     description:
-      "At Rerter, product design is more than aesthetics — it’s about purpose, clarity, and connection. We create clean, beautiful interfaces that reflect your vision and elevate your brand. Every screen is thoughtfully crafted to guide users effortlessly, blending form and function for a seamless experience. Our design team is ready to bring your story to life with precision and care.",
+      "We build your project from the ground up, turning the plan into a fully functional software solution. Our team of experts in design, development, and UI/UX works closely with you. Using agile methodologies, we ensure flexibility, transparency, and constant progress updates. You’ll always see how your system is evolving. Our goal is to deliver a reliable, scalable, and high-quality product that exceeds expectations.",
   },
   {
     title: "Product Delivery & Documentation",
     image: "/assets/website3.svg",
-    alt: "Product Delivery",
+    alt: "Product Documentation Delivery",
     description:
-      "This is where the vision becomes reality — one of the most exciting stages in the process. We unveil the finished product, ready for you to explore and use with confidence. You'll receive a smooth, hassle-free handoff complete with a live demo, clear documentation, and everything you need to hit the ground running. We ensure every detail works as it should — no surprises, just results.",
+      "This is the stage where your project is delivered as promised — a fully functional software solution built with precision. We provide clear documentation and guidance so you can use and manage your system with ease. Along with a smooth handoff and live demonstration, we make sure every feature works exactly as intended. No setbacks, no confusion — just reliable results you can trust.",
   },
 ];
 

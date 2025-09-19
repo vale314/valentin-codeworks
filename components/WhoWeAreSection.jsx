@@ -25,25 +25,25 @@ export default function WhoWeAreSection() {
         <div className="w-full md:w-1/2 order-3 md:order-1 flex items-center justify-center">
           <div className="max-w-sm text-center md:text-left">
             <h1 className="text-5xl md:text-4xl font-bold leading-tight text-white">
-              We build what <br /> you imagine
+              Turning your <br /> vision into reality
             </h1>
             <p className="mt-4 text-base leading-relaxed text-white">
               We’re glad you’re here.
               <br />
               <br />
-              Rerter is a product design studio dedicated to crafting meaningful
-              digital experiences. From UX research and design to frontend
-              development, our hands-on team brings the skills and insight
-              needed to turn your vision into a standout product. We focus on
-              intuitive functionality, thoughtful design, and delivering results
-              you'll be proud to share.
+              Valentin CodeWorks is a software development studio focused on
+              building high-quality web and desktop applications. We combine
+              native technologies, custom algorithms, and exceptional UI/UX
+              design to deliver solutions tailored to your needs. Alongside our
+              digital marketing expertise, we take your idea from concept to
+              launch—transforming it into a real-world project that stands out.
             </p>
-            <a
+            {/* <a
               href="/about"
               className="inline-flex mt-4 text-white text-base font-medium underline"
             >
               Know more about us
-            </a>
+            </a> */}
           </div>
         </div>
 

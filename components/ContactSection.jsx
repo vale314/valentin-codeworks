@@ -42,26 +42,26 @@ export default function ContactSection() {
 
         {/* Redes Sociales */}
         <div className="mt-10">
-          <h3 className="text-xl font-semibold">Our social media</h3>
+          <h3 className="text-xl font-semibold">Our Links</h3>
           <ul className="flex flex-col gap-4 mt-4 text-[#0E1E2E]">
             <li>
-              <a
-                href="https://www.linkedin.com/company/rerter/"
+              {/* <a
+                href="https://www.linkedin.com/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline"
               >
                 Linkedin
-              </a>
+              </a> */}
             </li>
             <li>
-              <a href="mailto:hello@rerter.com" className="underline">
-                hello@rerter.com
+              <a href="mailto:contact@rouv.com.mx" className="underline">
+                contact@rouv.com.mx
               </a>
             </li>
             <li>
               <a
-                href="https://calendly.com/hello-rerter"
+                href="https://calendly.com/valentin-ruiz-codeworks/30min"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline"

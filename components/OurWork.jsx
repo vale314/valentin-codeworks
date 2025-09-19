@@ -5,11 +5,11 @@ import Link from "next/link";
 
 export default function OurWork() {
   const imagesArr = [
-    "/assets/thumb-large-mobile.jpg",
-    "/assets/jobs1.jpg",
-    "/img/projects/google-play/thumb-3.jpg",
-    "/img/projects/google-play/thumb-4.jpg",
-    "/img/projects/google-play/thumb-5.jpg",
+    "/assets/main01.jpg",
+    "/assets/main02.jpg",
+    "/assets/main03.jpg",
+    "/assets/main04.jpg",
+    "/assets/main05.jpg",
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -36,14 +36,14 @@ export default function OurWork() {
   };
 
   return (
-    <section className="relative w-full h-full flex flex-col text-center text-white py-20 touch-pan-y bg-gradient-to-b from-[#03162A] to-[#021E3B]">
+    <section className="relative w-full h-full flex flex-col text-center text-white py-20 touch-pan-y bg-[#0085FF]">
       <div className="max-w-[1370px] w-full px-4 sm:px-8 mx-auto flex flex-col items-center">
         <h1 className="text-lg sm:text-xl font-normal mb-8">Our work</h1>
 
         {/* Title background */}
         <div className="relative w-full h-[80px] sm:h-[100px] overflow-hidden mb-4">
           <div className="absolute left-0 bottom-full translate-y-[90%] w-full text-[3.5rem] sm:text-[5rem] md:text-[7rem] font-normal text-white whitespace-nowrap z-10">
-            Google Play
+            Some Apps
           </div>
         </div>
 
@@ -78,16 +78,22 @@ export default function OurWork() {
 
         {/* CTA Buttons */}
         <div className="flex flex-col items-center justify-center mt-10 gap-4">
-          <button className="inline-flex items-center justify-center w-full max-w-[240px] h-10 text-base font-medium text-[#0E1E2E] bg-[#3EDF75] rounded-md transition-colors">
+          {/* <button className="inline-flex items-center justify-center w-full max-w-[240px] h-10 text-base font-medium text-[#0E1E2E] bg-[#3EDF75] rounded-md transition-colors">
             View project
-          </button>
-
+          </button> */}
           <Link
+            href="/our-projects"
+            className="inline-flex items-center justify-center w-full max-w-[240px] h-10 px-[0.2rem] text-base font-medium text-[#0E1E2E] bg-[#3EDF75] rounded-md transition-colors"
+          >
+            View all projects
+          </Link>
+
+          {/* <Link
             href="/our-projects"
             className="inline-flex text-base text-white underline"
           >
             View all projects
-          </Link>
+          </Link> */}
         </div>
       </div>
     </section>

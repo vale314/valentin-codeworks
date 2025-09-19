@@ -14,11 +14,11 @@ const services = [
       "User Research & Testing",
       "Rapid prototyping",
       "UX/UI Design",
-      "Custom Animations",
+      "Modern Animated Experiences",
     ],
     description:
-      "We’ll help you create a clear, consistent brand identity that connects with your audience. Whether you’re building a new brand or refreshing an old one.",
-    link: "/services/evaluation-design",
+      "We design brand identities that inspire trust and connection — perfect for creating something new or refreshing what already exists.",
+    link: "#",
   },
   {
     id: "tab2",
@@ -34,8 +34,8 @@ const services = [
       "API Development & Integration",
     ],
     description:
-      "We build websites and web apps that are unique and scalable, helping your business stand out.",
-    link: "/services/web-development",
+      "We craft web experiences that are distinctive, scalable, and tailored to your business.",
+    link: "#",
   },
   {
     id: "tab3",
@@ -50,23 +50,17 @@ const services = [
       "ERP Software",
     ],
     description:
-      "We create custom software that fits your business perfectly. Our solutions integrate seamlessly into your current systems and are built to grow with you.",
-    link: "/services/web-development",
+      "Our software solutions are crafted to fit your business perfectly, integrating smoothly and evolving with your growth.",
+    link: "#",
   },
   {
     id: "tab4",
     number: "04",
     title: "Mobile Development",
-    items: [
-      "IOS App Development",
-      "Android App Development",
-      "Wearable App Development",
-      "PWA Development",
-      "Hybrid App Development",
-    ],
+    items: ["Hybrid App Development", "PWA Development"],
     description:
-      "We design and develop mobile apps that your customers will love. From start to finish, we handle everything so you can focus on your business.",
-    link: "/services/web-development",
+      "We create mobile apps designed to engage your customers and grow your business — from concept to launch, we handle it all.",
+    link: "#",
   },
   {
     id: "tab5",
@@ -74,17 +68,13 @@ const services = [
     title: "Maintenance & Support",
     items: [
       "Performance Optimization",
-      "Security Monitoring & Updates",
       "Software & System Updates",
-      "Backup & Disaster Recovery",
-      "Server Maintenance & Management",
       "Database Management",
       "Third-Party Integration Support",
-      "Agile Project Development",
     ],
     description:
-      "We provide ongoing support to keep everything running smoothly and efficiently. Let us handle the tech so you can focus on growing your business.",
-    link: "/services/web-development",
+      "We deliver continuous support to ensure your systems run seamlessly. Leave the tech to us and focus on scaling your business.",
+    link: "#",
   },
   // Puedes seguir agregando más objetos como "tab3", "tab4", etc...
 ];
@@ -129,12 +119,12 @@ export default function ServicesTabs() {
                   ))}
                 </div>
                 <p className="mt-4 text-gray-600">{service.description}</p>
-                <a
+                {/* <a
                   href={service.link}
                   className="inline-block mt-4 font-semibold"
                 >
                   Learn More
-                </a>
+                </a> */}
               </div>
             </div>
           ))}
