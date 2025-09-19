@@ -68,23 +68,26 @@ export default function Menu() {
 
           {/* Navegación */}
           <ul className="z-10 space-y-12 text-3xl font-semibold text-gray-400">
-            {["Home", "About us", "Our projects"].map((item, i) => (
+            {[
+              { name: "Home", link: "/" },
+              { name: "Our projects", link: "/our-projects" },
+            ].map((item, i) => (
               <li key={i}>
-                <a
-                  href="#"
+                <Link
+                  href={item.link}
                   className={`flex flex-col items-center transition-opacity duration-300 ${
                     i === 0
                       ? "text-gray-900 opacity-100"
                       : "text-gray-400 opacity-40"
                   }`}
                 >
-                  {item}
+                  {item.name}
                   <div
                     className={`mt-2 h-[1px] w-[100px] ${
                       i === 0 ? "bg-gray-800" : "bg-gray-300"
                     }`}
                   ></div>
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
