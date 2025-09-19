@@ -4,7 +4,7 @@ import ServicesTabs from "@/components/ServicesTabs";
 import WhoWeAreSection from "@/components/WhoWeAreSection";
 import RootsSection from "@/components/RootsSection";
 import WhatWeDo from "@/components/WhatWeDo";
-import OurWork from "@/components/ourWork";
+import OurWork from "@/components/OurWork";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
