@@ -42,8 +42,8 @@ export default async function handler(req, res) {
     }
 
     const result = await resend.emails.send({
-      from: "Contact <contact@rouv.com.mx>", // usa remitente de dominio verificado en Resend
-      to: ["contact@rouv.com.mx"],
+      from: "Contact <contact@valentinruiz.com>", // usa remitente de dominio verificado en Resend
+      to: ["contact@valentinruiz.com"],
       subject: `New message from ${name}`,
       reply_to: email,
       text: `Name: ${name}\nEmail: ${email}\n\n${message}`,
