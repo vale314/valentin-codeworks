@@ -141,6 +141,13 @@ const PROJECTS = [
     img: "/assets/ourwork19.jpg",
     desc: "A modern sportswear e-commerce platform developed to enhance online sales through responsive design, optimized shopping experience, fast performance, and a visually dynamic interface tailored for sports and lifestyle brands.",
   },
+  {
+    slug: "alamos-branding",
+    title: "Alamo’s Branding",
+    type: "Branding & Web design",
+    img: "/assets/ourwork20.jpg",
+    desc: "A modern brand identity and website experience developed to strengthen digital presence through elegant visuals, responsive design, refined UI/UX,, and a professional presentation tailored for the construction materials industry.",
+  },
 ];
 
 export default function ProjectsSection() {
