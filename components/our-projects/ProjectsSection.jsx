@@ -4,7 +4,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 
-const FILTERS = ["All", "Branding & Web design", "Digital product design"];
+const FILTERS = ["All", "Branding & Web design", "E - Commerce"];
 
 const PROJECTS = [
   {
@@ -91,6 +91,55 @@ const PROJECTS = [
     type: "Management Software",
     img: "/assets/ourwork12.jpg",
     desc: "A comprehensive gym management platform developed in Java using Spring Boot and JavaFX, designed to streamline membership control, sales tracking, and overall business operations with efficiency and scalability.",
+  },
+  {
+    slug: "urdi-medical-center",
+    title: "URDI Medical Center",
+    type: "Branding & Web design",
+    img: "/assets/ourwork13.jpg",
+    desc: "A modern healthcare website designed to strengthen online visibility through responsive design, intuitive navigation, SEO optimization, and a professional user experience tailored for rehabilitation and wellness services.",
+  },
+  {
+    slug: "esto-es-jalisco",
+    title: "Esto Es Jalisco",
+    type: "Branding & Web design",
+    img: "/assets/ourwork14.jpg",
+    desc: "A modern mariachi website created to increase online visibility and client bookings through responsive design, engaging visuals, SEO optimization, and a professional digital presence tailored for the entertainment industry.",
+  },
+  {
+    slug: "articaps-ecommerce",
+    title: "Articaps’ Ecommerce",
+    type: "E - Commerce",
+    img: "/assets/ourwork15.jpg",
+    desc: "A modern streetwear e-commerce platform developed to enhance online sales through responsive design, optimized shopping experience, mobile-first performance, and a visually engaging interface tailored for fashion and apparel brands.",
+  },
+  {
+    slug: "beauty-first",
+    title: "Beauty First",
+    type: "Branding & Web design",
+    img: "/assets/ourwork16.jpg",
+    desc: "A modern aesthetic care website designed to elevate brand presence through elegant visuals, responsive design, SEO optimization, and a refined user experience tailored for beauty and cosmetic services.",
+  },
+  {
+    slug: "alamos-ecommerce",
+    title: "Alamo’s Ecommerce",
+    type: "E - Commerce",
+    img: "/assets/ourwork17.jpg",
+    desc: "A responsive construction materials e-commerce platform developed to improve online sales, product visibility, and customer experience through modern UI/UX, optimized performance, and mobile-first shopping functionality.",
+  },
+  {
+    slug: "tinto-green",
+    title: "Tinto Green",
+    type: "Branding & Web design",
+    img: "/assets/ourwork18.jpg",
+    desc: "An ecological laundry service website designed to strengthen brand identity through responsive design, modern UI/UX, SEO optimization, and a clean digital experience focused on sustainability and professional services.",
+  },
+  {
+    slug: "legado-sports-ecommerce",
+    title: "Legado Sports’ Ecommerce",
+    type: "E - Commerce",
+    img: "/assets/ourwork19.jpg",
+    desc: "A modern sportswear e-commerce platform developed to enhance online sales through responsive design, optimized shopping experience, fast performance, and a visually dynamic interface tailored for sports and lifestyle brands.",
   },
 ];
 
